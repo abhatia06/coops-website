@@ -8,7 +8,7 @@ A small, responsive React website for Galaxy Home Daycare. It uses Vite for deve
 2. Run `npm install` once, then `npm run dev`. In Windows PowerShell, use `npm.cmd install` and `npm.cmd run dev` if PowerShell blocks the `npm.ps1` script.
 3. Open the local URL printed by Vite.
 
-Run `npm run build` to create the deployable site in `dist/`, or `npm run preview` to preview that build locally.
+Run `npm run build` to create the deployable site in `dist/`: it contains `index.html`, bundled CSS and JavaScript under `assets/`, the daycare images, and the custom-domain `CNAME`. The GitHub Actions Pages workflow publishes `dist/` automatically when changes are pushed to `main`. In Windows PowerShell, use `npm.cmd run build` if script execution is blocked. Run `npm run preview` to preview the build locally.
 
 ### Pages
 
