@@ -1,2 +1,2 @@
 
-This is a vibecoded website for one of my family members. I am not a web developer in any way. I'm mostly an embedded systems developer
+This is a vibecoded website for one of my family members. I am not a web developer in any way. I'm mostly an embedded systems developer. If you're interested in some of my other works, please look at my OS and the programming language.
